@@ -1,3 +1,5 @@
+![State Transition Probability Matrix](Markov_Chain_Transition_Diagram.png)
+
 USD/THB Exchange Rate Analysis Using Markov Chain
 
 Project Overview
